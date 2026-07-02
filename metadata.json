@@ -1,0 +1,5 @@
+{
+  "name": "Interview Integrity AI",
+  "description": "Real-time interview plagiarism detection using live speech-to-text, AI-powered search analysis, and gaze tracking.",
+  "requestFramePermissions": ["microphone", "camera"]
+}
