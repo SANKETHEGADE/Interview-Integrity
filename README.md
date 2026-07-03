@@ -10,28 +10,28 @@ An AI-powered interview proctoring system that detects plagiarism, scripted answ
 ### Upload Lab — Forensic Audit Mode
 > Upload a recorded interview video for cross-spectral transcription and behavioral mapping.
 
-![Upload Lab](SDC_01.jpeg)
+![Upload Lab](SDC%2001.jpeg)
 
 ---
 
 ### Live Feed — Vision Initialized
 > Real-time camera feed with live speech transcription and event logging. The system maps voice segments and tracks gaze continuously.
 
-![Live Feed](SDC_02.jpeg)
+![Live Feed](SDC%2002.jpeg)
 
 ---
 
 ### Analysis Results — High Risk Sequence Detected
 > Gemini Engine V2.0 returns a plagiarism score, AI output probability, audit summary, and flagged phrases with source references.
 
-![Analysis Results](SDC_03.jpeg)
+![Analysis Results](SDC%2003.jpeg)
 
 ---
 
 ### Flagged Sequences & Referenced Sources
 > Suspicious phrases are highlighted and matched against online sources (GeeksForGeeks, TutorialsPoint, W3Schools, etc.)
 
-![Flagged Sequences](SDC_04.jpeg)
+![Flagged Sequences](SDC%2004.jpeg)
 
 ---
 
