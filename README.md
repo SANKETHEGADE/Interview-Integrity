@@ -1,4 +1,4 @@
-# IntegrityOS 🛡️
+# IntegrityOS 
 ### Automated Proctoring System — Powered by Gemini Engine V2.0
 
 An AI-powered interview proctoring system that detects plagiarism, scripted answers, and AI-generated content in real time — while simultaneously tracking candidate eye gaze using computer vision. Built with React, TensorFlow.js, and Google Gemini AI.
@@ -43,23 +43,23 @@ Hiring teams often can't tell whether a candidate's polished answer was genuinel
 
 ## Features
 
-### 🎤 Live Speech Transcription (Live Feed Mode)
+###  Live Speech Transcription (Live Feed Mode)
 - Records and transcribes the candidate's spoken answers in real time via Web Speech API
 - Displays timestamped event logs as voice segments are mapped
 - Requires a minimum of 20 voice segments to generate a cross-referenced integrity report
 
-### 📹 Upload Lab — Forensic Audit Mode
+###  Upload Lab — Forensic Audit Mode
 - Upload a pre-recorded interview video (up to 20MB, AES-256 session encryption)
 - System performs cross-spectral transcription and behavioral mapping from the video
 - Generates the same full integrity report without needing a live session
 
-### 👁️ Gaze Tracking with Computer Vision
+###  Gaze Tracking with Computer Vision
 - Uses TensorFlow.js Face Mesh model to track eye direction in real time
 - Detects when the candidate looks left, right, up, or away from the screen
 - Counts look-away incidents and includes gaze behavior in the final audit summary
 - 3-point calibration system (center → left → right) for personalised thresholds
 
-### 🔎 Gemini Engine V2.0 — AI Integrity Analysis
+###  Gemini Engine V2.0 — AI Integrity Analysis
 Sends the full transcript + gaze data to Google Gemini AI and returns:
 - **Plagiarism Score** (0–100%) — similarity to online answer banks and sources
 - **AI Output Probability** (0–100%) — likelihood the answer was AI-generated
@@ -68,7 +68,7 @@ Sends the full transcript + gaze data to Google Gemini AI and returns:
 - **Referenced Sources** — matched URLs (GeeksForGeeks, TutorialsPoint, W3Schools, etc.)
 - **Audit Summary** — detailed explanation of findings including gaze behavior analysis
 
-### 📊 Results Dashboard
+###  Results Dashboard
 - Circular score indicators for plagiarism and AI probability
 - Colour-coded risk badge (High Risk Sequence / Moderate / Clear)
 - Full audit summary in plain language
